@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora — Дмитро | Веброзробник</title>
+    <meta name="description" content="Привіт, мене звати Дмитро. Створюю сучасні сайти для людей та бізнесу.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080b09;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #1b241e;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00ff88;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #cccccc;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ff88;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 70px 8%;
+            background: radial-gradient(
+                circle at 80% 50%,
+                #10301e,
+                transparent 40%
+            );
+        }
+
+        .content {
+            max-width: 750px;
+        }
+
+        .tag {
+            color: #00ff88;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 7vw, 75px);
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #00ff88;
+        }
+
+        .description {
+            color: #a0a0a0;
+            font-size: 19px;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 30px;
+            background: #00ff88;
+            color: #050805;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 25px #00ff8855;
+        }
+
+        section {
+            padding: 90px 8%;
+        }
+
+        .title {
+            font-size: 42px;
+            margin-bottom: 35px;
+        }
+
+        .title span {
+            color: #00ff88;
+        }
+
+        .about-text {
+            color: #aaaaaa;
+            font-size: 19px;
+            line-height: 1.9;
+            max-width: 850px;
+        }
+
+        .services {
+            background: #0e1310;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(220px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .card {
+            background: #151c17;
+            border: 1px solid #26352a;
+            padding: 30px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #00ff88;
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #00ff88;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aaaaaa;
+            line-height: 1.7;
+        }
+
+        .contact {
+            text-align: center;
+            background: radial-gradient(
+                circle at center,
+                #10301e,
+                #080b09 70%
+            );
+        }
+
+        .contact p {
+            color: #aaaaaa;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #666666;
+            border-top: 1px solid #1b241e;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+
+            .hero {
+                padding: 50px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <div class="logo">Nexora</div>
+
+        <nav>
+            <a href="#about">Про мене</a>
+            <a href="#services">Послуги</a>
+            <a href="#contact">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- Головний блок -->
+    <div class="hero">
+        <div class="content">
+
+            <div class="tag">
+                Веброзробка • Digital
+            </div>
+
+            <h1>
+                Привіт, мене<br>
+                звати <span>Дмитро.</span>
+            </h1>
+
+            <p class="description">
+                Я початківець веброзробник.
+                Створюю сучасні, стильні та зручні сайти
+                для людей і бізнесу.
+                Розвиваюся у сфері IT, вивчаю нові технології
+                та втілюю цікаві ідеї в життя.
+            </p>
+
+            <a href="https://t.me/vatari5q" class="btn">
+                Зв'язатися зі мною →
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Про мене -->
+    <section id="about">
+
+        <h2 class="title">
+            Про <span>мене</span>
+        </h2>
+
+        <p class="about-text">
+            Привіт! Мене звати Дмитро, мені 19 років.
+            Нещодавно я почав займатися створенням сайтів
+            та активно розвиваюся у сфері веброзробки.
+
+            <br><br>
+
+            Мені подобається створювати сучасні,
+            стильні та зручні сайти, втілювати ідеї
+            в життя та постійно дізнаватися щось нове.
+
+            <br><br>
+
+            Зараз я працюю над власними проєктами,
+            вдосконалюю навички та готовий брати замовлення
+            на створення сайтів для людей і бізнесу.
+
+            <br><br>
+
+            Моя мета — створювати якісні цифрові
+            продукти та розвиватися як веброзробник.
+        </p>
+
+    </section>
+
+    <!-- Послуги -->
+    <section id="services" class="services">
+
+        <h2 class="title">
+            Що я <span>роблю</span>
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Вебдизайн</h3>
+                <p>
+                    Створення сучасних та привабливих
+                    дизайнів сайтів.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Веброзробка</h3>
+                <p>
+                    Розробка сайтів-візиток,
+                    лендингів та портфоліо.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Digital-проєкти</h3>
+                <p>
+                    Робота над цифровими проєктами
+                    та розвиток онлайн-присутності.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Контакти -->
+    <section id="contact" class="contact">
+
+        <h2 class="title">
+            Маєш <span>ідею?</span>
+        </h2>
+
+        <p>
+            Напиши мені в Telegram — обговоримо твій проєкт.
+        </p>
+
+        <a href="https://t.me/vatari5q" class="btn">
+            Telegram @vatari5q →
+        </a>
+
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        © 2026 Nexora — Дмитро. Усі права захищені.
+    </footer>
+
+</body>
+</html>
